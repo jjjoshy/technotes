@@ -1,6 +1,6 @@
 site_name: Joshy's Cloud & DevOps Handbook
 site_url: https://jjjoshy.github.io/technotes/
-repo_url: https://github.com
+repo_url: https://github.com/jjjoshy/technotes
 repo_name: jjjoshy/technotes
 
 theme:
@@ -44,10 +44,18 @@ markdown_extensions:
 nav:
   - Home: index.md
   - AWS Cloud:
+      - AWS Core Concepts: 01-aws/aws-core-concepts.md
       - Account Setup & IAM: 01-aws/iam-account-setup.md
+      - EC2 Basics: 01-aws/ec2-basics.md
+      - VPC Networking: 01-aws/vpc-networking.md
+      - S3 Object Storage: 01-aws/s3-object-storage.md
+      - Databases and Storage: 01-aws/databases-and-storage.md
+      - Serverless with Lambda: 01-aws/serverless-lambda.md
+      - CloudWatch Monitoring: 01-aws/monitoring-cloudwatch.md
+      - Cost Management & FinOps: 01-aws/cost-management-finops.md
   - Terraform & IaC:
-      - Terraform Basics: 02-terraform/terraform-basics.md
+      - Terraform Fundamentals: 02-terraform/terraform-basics.md
   - Kubernetes:
-      - Core Concepts: 03-kubernetes/k8s-basics.md
+      - Kubernetes Fundamentals: 03-kubernetes/k8s-basics.md
   - CI/CD & Automation:
-      - GitHub Actions: 04-cicd/github-actions.md
+      - CI/CD and GitHub Actions: 04-cicd/github-actions.md
