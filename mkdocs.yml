@@ -59,3 +59,11 @@ nav:
       - Kubernetes Fundamentals: 03-kubernetes/k8s-basics.md
   - CI/CD & Automation:
       - CI/CD and GitHub Actions: 04-cicd/github-actions.md
+  - Quiz:
+      - Quiz Overview: quiz/index.md
+      - Kubernetes: quiz/kubernetes.md
+      - AWS: quiz/aws.md
+      - Terraform: quiz/terraform.md
+      - CI/CD and GitOps: quiz/cicd-gitops.md
+      - Linux and Containers: quiz/linux-containers.md
+      - Networking and Observability: quiz/networking-observability.md
