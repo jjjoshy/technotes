@@ -67,3 +67,4 @@ nav:
       - CI/CD and GitOps: quiz/cicd-gitops.md
       - Linux and Containers: quiz/linux-containers.md
       - Networking and Observability: quiz/networking-observability.md
+      - DORA Metrics: quiz/dora-metrics.md
