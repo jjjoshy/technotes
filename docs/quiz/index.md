@@ -8,6 +8,7 @@ Practice these questions by explaining the reasoning, trade-offs, and failure mo
 - [AWS](aws.md)
 - [Terraform](terraform.md)
 - [CI/CD and GitOps](cicd-gitops.md)
+- [DORA Metrics](dora-metrics.md)
 - [Linux and Containers](linux-containers.md)
 - [Networking and Observability](networking-observability.md)
 
